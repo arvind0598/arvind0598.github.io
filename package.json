@@ -18,7 +18,7 @@
     "@tabler/icons": "^3.34.1",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.3.3",
-    "astro-compress": "^2.3.8",
+    "astro-compress": "^2.4.4",
     "astro-compressor": "^1.1.2",
     "tailwindcss": "^4.3.3"
   },
